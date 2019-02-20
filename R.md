@@ -1,8 +1,9 @@
 # ptosh-format.Rの使い方
 ## （初回のみ）tidyrパッケージのインストール
-6行め「# install.packages("tidyr")」の、先頭の#を消して実行する。  
+ptosh-format.Rの15行目「# install.packages("tidyr")」の、先頭の#を消し、その行のみ実行する。  
+実行終了後、先頭に#を追記し元の状態に戻す。    
 ## 入力ファイルの設定とパスの書き換え
-任意の場所のフォルダ配下に「input」「external」の2フォルダを作成する。
+任意の場所のフォルダ配下に「input」「external」の2フォルダを作成する。  
 「input」フォルダに、該当試験に関するcsvファイルを格納する。  
 「external」フォルダに、「option.csv」と「sheet.csv」を格納する。  
 ソース内で「parent_path」を検索し、最初に出てくる  
