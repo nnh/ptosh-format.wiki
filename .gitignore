@@ -1,13 +1,5 @@
 # Created by https://www.gitignore.io/api/windows,sas,macos
 ### Added by Tosh ###
-/ADS/
-/LOG/
-/RAWDATA/*
-/RESULT/
-!/RAWDATA/EXT/
-/output/
-/diff/
-/diffedit/
 *.Rproj
 ### R ###
 .Rproj.user
@@ -56,9 +48,6 @@ Temporary Items
 *.xlsm
 *.csv
 packrat/lib*/
-/input/
-/external/
-/variable_list/
-/log/
 *.html
-/common_files/
+common_files
+!*.png
