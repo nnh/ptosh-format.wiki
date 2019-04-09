@@ -51,3 +51,4 @@ packrat/lib*/
 *.html
 common_files
 !*.png
+*.pptx

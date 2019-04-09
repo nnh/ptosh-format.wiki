@@ -1,36 +1,24 @@
 common
 ================
 ohtsuka
-2019-04-08
+2019-04-09
 
 ## 実行ファイルのダウンロード
 
-[ptosh-format](https://github.com/nnh/ptosh-format)のページをGoogleChromeなどのブラウザで開きます。  
-![pic](https://github.com/nnh/ptosh-format/wiki/images/url.png)  
-\#\# 実行ファイルのダウンロード GitHubへのログインが必要な場合があります。「Sign
-in」からログインしてください。  
-![pic](https://github.com/nnh/ptosh-format/wiki/images/github_login_404.png)  
-![pic](https://github.com/nnh/ptosh-format/wiki/images/github_login.png)
+[ptosh-format](https://github.com/nnh/ptosh-format)のページをGoogleChromeなどのブラウザで開きます。
 
-## 実行ファイルのダウンロード
+![ptosh-format](https://github.com/nnh/ptosh-format/wiki/images/url.png)
 
-「Clone or download」をクリックし、開いたポップアップの「Download ZIP」をクリックします。
-![pic](https://github.com/nnh/ptosh-format/wiki/images/download_zip.png)
+    [1] "GitHubへのログインが必要な場合があります。「Sign in」からログインしてください。"
 
-## Slide with R Output
+![GitHubへのログインが必要な場合があります。「Sign
+in」からログインしてください。](https://github.com/nnh/ptosh-format/wiki/images/github_login_404.png)
 
-``` r
-summary(cars)
-```
+    [1] "ID、パスワードを入れてログインしてください。"
 
-    ##      speed           dist       
-    ##  Min.   : 4.0   Min.   :  2.00  
-    ##  1st Qu.:12.0   1st Qu.: 26.00  
-    ##  Median :15.0   Median : 36.00  
-    ##  Mean   :15.4   Mean   : 42.98  
-    ##  3rd Qu.:19.0   3rd Qu.: 56.00  
-    ##  Max.   :25.0   Max.   :120.00
+![temp\_message](https://github.com/nnh/ptosh-format/wiki/images/github_login.png)
 
-## Slide with Plot
+    [1] "「Clone or download」をクリックし、開いたポップアップの「Download ZIP」をクリックします。"
 
-![](/Users/admin/Documents/GitHub/ptosh-format.wiki/common.md/common_files/figure-gfm/pressure-1.png)<!-- -->
+![「Clone or download」をクリックし、開いたポップアップの「Download
+ZIP」をクリックします。](https://github.com/nnh/ptosh-format/wiki/images/download_zip.png)
