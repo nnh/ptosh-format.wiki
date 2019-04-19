@@ -2,6 +2,7 @@
 ##  ptosh-format.sasの保存場所
 ptosh-format.sasはデータ科学室フォルダ内の以下のパスに、ptosh-formatフォルダのセットとして保存してあります。
 * \\ARONAS\Projects\NMC データ科学室\SAS\ptosh-format
+
 使用される際は、ptosh-formatフォルダをコピー・移動の上、program内のプログラムから実行をお願いいたします。
 ちなみに、ptosh-format内は以下の4フォルダから構成されています。
 * ads - プログラム実行後のデータが出力されます。
