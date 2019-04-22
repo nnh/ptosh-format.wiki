@@ -16,7 +16,9 @@ SASプログラム内のマクロにて、ファイルの格納場所を自動�
 * \input\rawdata\\(rawdata).csv
 * \ptosh-format
 [trialフォルダ]
+
 ├── input
+
 │      ├── ext
 │      │      ├── option.csv
 │      │      └── sheet.csv
