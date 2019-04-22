@@ -1,10 +1,10 @@
 # ptosh-format.sasの使い方
 ##  ptosh-format.sasの保存場所
-ptosh-formatプログラムは、このGitHubのptosh-format/sasページに、または、データ科学室フォルダ内の以下のパスに、ptosh-formatフォルダ内の一部として保存してあります。
+ptosh-formatプログラムは、このGitHubのptosh-format/sas/ページに、または、データ科学室フォルダ内の以下のパスに、ptosh-formatフォルダ内の一部として保存してあります。
 * \\ARONAS\Projects\NMC データ科学室\SAS\ptosh-format
 
-使用される際は、ptosh-formatフォルダをコピー・移動の上、program内のプログラムから実行をお願いいたします。
-ちなみに、ptosh-format内は以下の4フォルダから構成されています。
+使用される際は、ptosh-formatフォルダをコピー・移動させた上で、program内のプログラムから実行をお願いいたします。
+ちなみに、ptosh-formatのフォルダは以下の4つから構成されています。
 * ads - プログラム実行後のデータが出力されます。
 * log - プログラム実行時のログが出力されます。
 * program - プログラムが格納されています。
