@@ -3,7 +3,7 @@
 ptosh-formatプログラムは、このGitHubのptosh-format/sas/に、または、データ科学室フォルダ内の以下のパスに、ptosh-formatフォルダ内の一部として保存してあります。
 * \\ARONAS\Projects\NMC データ科学室\SAS\ptosh-format
 
-使用される際は、ptosh-formatフォルダをコピー・移動させた上で、program内のプログラムから実行をお願いいたします。
+使用される際は、ptosh-formatフォルダをそのままコピー・移動させた上で、program内のプログラムから実行をお願いいたします。
 ちなみに、ptosh-formatのフォルダは以下の4つから構成されています。
 * ads - プログラム実行後のデータが出力されます。
 * log - プログラム実行時のログが出力されます。
