@@ -1,6 +1,6 @@
 # ptosh-format.sasの使い方
 ##  ptosh-format.sasの保存場所
-ptosh-format.sasはデータ科学室フォルダ内の以下のパスに、ptosh-formatフォルダのセットとして保存してあります。
+ptosh-formatプログラムは、このGitHubのptosh-format/sasページに、または、データ科学室フォルダ内の以下のパスに、ptosh-formatフォルダ内の一部として保存してあります。
 * \\ARONAS\Projects\NMC データ科学室\SAS\ptosh-format
 
 使用される際は、ptosh-formatフォルダをコピー・移動の上、program内のプログラムから実行をお願いいたします。
