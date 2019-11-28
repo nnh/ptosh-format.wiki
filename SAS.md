@@ -1,6 +1,6 @@
 # ptosh-format.sasの使い方
 ##  ptosh-format.sasの保存場所
-ptosh-formatプログラムは、このGitHubのptosh-format/program/に格納されておりますので、使用される際はGitHubよりダウンロードしてください。詳細な手順は、[ptosh-format ユーザー利用マニュアル](https://drive.google.com/open?id=1231K2_36DI-GxaMO7TObHgIS1LIOF03ojkiwWHoWpJ8)に記載してありますので、ご参照ください。
+ptosh-formatプログラムは、このGitHubのptosh-format/program/に格納されておりますので、使用される際はGitHubよりダウンロードしてください。詳細な手順は、ptosh-format ユーザー利用マニュアルに記載してありますので、ご参照ください。
 ##  ファイルパスの設定
 SASプログラム内のマクロにて、ファイルの格納場所を自動的に取得する仕様になっております。ただし、ファイルパスが以下の構成を含む必要があるので、実行前にフォルダの階層を確認または設定してください。
 * \input\ext\options.csv
